@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+app/__init__.py
+app/config.py
+app/main.py
+app/schemas.py
+app/speech.py
+app/storage.py
+lumivoice_engine.egg-info/PKG-INFO
+lumivoice_engine.egg-info/SOURCES.txt
+lumivoice_engine.egg-info/dependency_links.txt
+lumivoice_engine.egg-info/requires.txt
+lumivoice_engine.egg-info/top_level.txt
+tests/test_api.py
+tests/test_storage.py
